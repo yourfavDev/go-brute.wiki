@@ -1,9 +1,9 @@
 # Building the project cross-platform
 Simply specify the GOOS environment variable before compiling
 * Windows:
-   set GOOS=windows
+   `set GOOS=windows`
 * Linux:
-   set GOOS=linux
+   `set GOOS=linux`
 
 ***
 _Make sure you have the required dependencies before actually compiling_
